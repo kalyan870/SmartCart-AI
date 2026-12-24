@@ -5,6 +5,12 @@
 <p align="center"><strong>An e-commerce project concept focused on product discovery, comparison, and a responsive shopping flow.</strong></p>
 **Live link:** [https://advanced-e-commerce-rnwv.bolt.host](https://advanced-e-commerce-rnwv.bolt.host)
 
+## Live preview
+
+![Live screenshot of SmartCart AI — Intelligent Shopping Concept](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://advanced-e-commerce-rnwv.bolt.host)
+
 ## Intended experience
 
 The project description proposes smart product search and checkout. A useful implementation should make product details, prices, availability, and checkout state clear, and should explain what personalization uses.
