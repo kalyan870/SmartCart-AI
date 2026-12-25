@@ -1,6 +1,6 @@
 # SmartCart AI — Intelligent Shopping Concept
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FSmartCart-AI-181717?style=flat-square&logo=github)](https://github.com/kalyan870/SmartCart-AI) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/SmartCart-AI) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://advanced-e-commerce-rnwv.bolt.host)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FSmartCart-AI-181717?style=flat-square&logo=github)](https://github.com/kalyan870/SmartCart-AI) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://advanced-e-commerce-rnwv.bolt.host)
 
 <p align="center"><strong>An e-commerce project concept focused on product discovery, comparison, and a responsive shopping flow.</strong></p>
 **Live link:** [https://advanced-e-commerce-rnwv.bolt.host](https://advanced-e-commerce-rnwv.bolt.host)
